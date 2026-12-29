@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2b1055">
+  <title>Heiße Kartoffel</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="ui.js"></script>
+</head>
+<body>
+<main>
+  <section id="setup">
+    <img class="potato" src="icon.svg" alt="">
+    <h1>Heiße Kartoffel</h1>
+    <div id="names"></div>
+    <div class="row"><button id="remove">− Spieler</button><button id="add">+ Spieler</button></div>
+    <div class="row"><button id="less" aria-label="Weniger Runden">−</button><p><b id="rounds"></b><br>Runden</p><button id="more" aria-label="Mehr Runden">+</button></div>
+    <button id="start" class="primary">Spiel starten</button>
+  </section>
+
+  <section id="ready" hidden>
+    <p id="ready-round"></p>
+    <h1 id="ready-name"></h1>
+    <p>fängt an. Handy nehmen!</p>
+    <button id="go" class="primary big">Los!</button>
+  </section>
+
+  <section id="play" hidden>
+    <img id="potato-small" class="potato small" src="icon.svg" alt="">
+    <h1 id="turn"></h1>
+    <div id="task"></div>
+  </section>
+
+  <section id="pass" hidden>
+    <p>Geschafft! Gib weiter an</p>
+    <h1 id="pass-name"></h1>
+    <button id="take" class="primary big"></button>
+  </section>
+
+  <section id="boom" hidden>
+    <h1 class="bang">BUMM!</h1>
+    <p id="loser"></p>
+    <ol id="standings"></ol>
+    <button id="next" class="primary"></button>
+  </section>
+
+  <section id="end" hidden>
+    <h1>Rangliste</h1>
+    <ol id="final"></ol>
+    <button id="again" class="primary">Neues Spiel</button>
+  </section>
+</main>
+</body>
+</html>
